@@ -235,21 +235,6 @@ python main.py
 
 ---
 
-# 📸 Screenshots
-
-> Add screenshots here
-
-### Dashboard
-
-<img src="images/dashboard.png" width="800">
-
----
-
-### Analytics
-
-<img src="images/chart.png" width="800">
-
----
 
 # 📊 Future Enhancements
 
